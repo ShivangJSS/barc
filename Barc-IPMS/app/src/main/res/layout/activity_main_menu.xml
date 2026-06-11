@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.MainMenu">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/margin10">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/tv_person_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/welcome_naresh"
+                android:textColor="@color/color_black"
+                android:textSize="@dimen/text_22"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin25"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_person_name"
+                android:orientation="vertical">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cv_dashboard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/color_blue_google"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="@dimen/margin8"
+                    app:cardElevation="@dimen/margin5"
+                    app:cardMaxElevation="@dimen/margin8"
+                    app:contentPadding="@dimen/margin10"
+                    app:cardPreventCornerOverlap="true"
+                    app:cardUseCompatPadding="false"
+                    >
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tv_dashboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:padding="@dimen/margin45"
+                        android:text="@string/dashboard"
+                        android:textColor="@android:color/white"
+                        android:textSize="@dimen/text_22"
+                        android:textStyle="bold"
+                        />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cv_synchronise"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/color_blue_google"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="@dimen/margin8"
+                    app:cardElevation="@dimen/margin5"
+                    app:cardMaxElevation="@dimen/margin8"
+                    app:contentPadding="@dimen/margin10"
+                    android:layout_marginTop="@dimen/margin25"
+                    app:cardPreventCornerOverlap="true"
+                    app:cardUseCompatPadding="false">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tv_synchronise"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:padding="@dimen/margin45"
+                        android:text="@string/synchronise"
+                        android:textColor="@android:color/white"
+                        android:textSize="@dimen/text_22"
+                        android:textStyle="bold"
+                        />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cv_synchronise_audio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/color_blue_google"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="@dimen/margin8"
+                    app:cardElevation="@dimen/margin5"
+                    app:cardMaxElevation="@dimen/margin8"
+                    app:contentPadding="@dimen/margin10"
+                    android:layout_marginTop="@dimen/margin25"
+                    app:cardPreventCornerOverlap="true"
+                    app:cardUseCompatPadding="false"
+                    android:visibility="visible">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tv_synchronise_audio"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:padding="@dimen/margin45"
+                        android:text="@string/synchronize_audio"
+                        android:textColor="@android:color/white"
+                        android:textSize="@dimen/text_22"
+                        android:textStyle="bold"
+                        />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cv_export_db"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/color_blue_google"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="@dimen/margin8"
+                    app:cardElevation="@dimen/margin5"
+                    app:cardMaxElevation="@dimen/margin8"
+                    app:contentPadding="@dimen/margin10"
+                    android:layout_marginTop="@dimen/margin25"
+                    app:cardPreventCornerOverlap="true"
+                    android:visibility="gone"
+                    app:cardUseCompatPadding="false">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tv_export_db"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:padding="@dimen/margin45"
+                        android:text="@string/export_db"
+                        android:textColor="@android:color/white"
+                        android:textSize="@dimen/text_22"
+                        android:textStyle="bold"
+                        />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cv_design_control"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/color_blue_google"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="@dimen/margin8"
+                    app:cardElevation="@dimen/margin5"
+                    app:cardMaxElevation="@dimen/margin8"
+                    app:contentPadding="@dimen/margin10"
+                    android:layout_marginTop="@dimen/margin25"
+                    app:cardPreventCornerOverlap="true"
+                    app:cardUseCompatPadding="false">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tv_design_control"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:padding="@dimen/margin45"
+                        android:text="@string/designcontrol"
+                        android:textColor="@android:color/white"
+                        android:textSize="@dimen/text_22"
+                        android:textStyle="bold"
+                        />
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

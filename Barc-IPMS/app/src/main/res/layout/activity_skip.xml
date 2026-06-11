@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="@dimen/_10sdp"
+    tools:context=".accompaniment.SkipActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:background="@drawable/bg_spinner"
+        android:orientation="vertical">
+
+        <Spinner
+            android:id="@+id/spn_skip"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txt_other"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Please Specify "
+        android:visibility="gone"
+        android:textColor="@color/color_black"/>
+
+    <EditText
+        android:id="@+id/etxt_other"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="4dp"
+        android:paddingLeft="4dp"
+        android:textSize="14sp"
+        android:visibility="gone"
+        android:background="@drawable/bg_spinner"
+        android:textColor="@color/color_black"/>
+
+    <!--survey id-->
+    <TextView
+        android:id="@+id/txt_survey_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Enter Survey Id "
+        android:textColor="@color/color_black"/>
+
+    <EditText
+        android:id="@+id/etxt_survey_id"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="4dp"
+        android:paddingLeft="4dp"
+        android:textSize="14sp"
+        android:enabled="false"
+        android:inputType="number"
+        android:background="@drawable/bg_spinner"
+        android:textColor="@color/color_black"/>
+
+    <Button
+        android:id="@+id/btn_submit"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="@string/submit"
+        android:backgroundTint="@color/color_green_google"
+        android:paddingTop="@dimen/margin15"
+        android:paddingBottom="@dimen/margin15"
+        app:cornerRadius="@dimen/margin8"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="@dimen/_16sdp"
+        android:layout_gravity="center"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>

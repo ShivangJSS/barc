@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:tools="http://schemas.android.com/tools"
+package="com.ipmf.barc_demo"
+tools:ignore="UnusedAttribute">
+
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission
+    android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+    tools:ignore="ScopedStorage" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+<uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+<uses-permission android:name="android.permission.BROADCAST_STICKY" />
+<uses-permission android:name="android.permission.BLUETOOTH" />
+<uses-permission android:name="android.permission.STORAGE" />
+<uses-permission android:name="android.permission.GET_ACCOUNTS" />
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+<uses-permission
+    android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"
+    tools:ignore="SystemPermissionTypo" />
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+<uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+<uses-permission
+    android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+    tools:ignore="ScopedStorage" />
+
+<application
+    android:allowBackup="false"
+    android:icon="@drawable/app_logo"
+    android:label="@string/app_name"
+    android:requestLegacyExternalStorage="true"
+    android:roundIcon="@drawable/app_logo"
+    android:supportsRtl="false"
+    android:theme="@style/AppTheme"
+    android:usesCleartextTraffic="true"
+    tools:ignore="GoogleAppIndexingWarning,UnusedAttribute">
+    <activity
+        android:name=".SelectionActivity"
+        android:exported="true"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+    <activity
+        android:name=".activities.QualifyingCriteriaActivity"
+        android:exported="false" />
+    <activity
+        android:name=".accompaniment.SkipActivity"
+        android:exported="false"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name=".activities.SupplementaryRequest"
+        android:exported="false"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name=".activities.SyncAudio"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".designControl.DashBoard"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".designControl.PrimaryVariable"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".designControl.SecondaryVariable"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity android:name=".activities.UpdateAppActivity"  android:exported="false" />
+    <activity
+        android:name=".activities.TerminateActivity"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.TerminateActivity2"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.ClusterListActivity"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".StartingPointActivity"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.ClusterDetails"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.AddressSelection"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".SurveyStatus"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".Dashboard"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.MainMenu"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.NextSurvey"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.UpdateQuestions"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.SurveyListActivity"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <!--
+<activity
+        android:name=".login.LoginActivity"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    -->
+    <activity
+        android:name=".forgot_password.ForgotPassword"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.SurveyActivity"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".activities.HouseholdSurveyActivity"
+        android:exported="false"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppTheme" />
+    <activity
+        android:name=".login.LoginActivity"
+        android:exported="true"
+        android:screenOrientation="portrait"
+        android:theme="@style/AppThemeLogin">
+        <!--            <intent-filter>-->
+        <!--                <action android:name="android.intent.action.MAIN" />-->
+
+        <!--                <category android:name="android.intent.category.LAUNCHER" />-->
+        <!--            </intent-filter>-->
+    </activity>
+    <!--
+<service
+        android:name=".service.MyFirebaseMessagingService"
+        android:directBootAware="true"
+        android:exported="false">
+        <intent-filter>
+            <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+        </intent-filter>
+    </service>
+    <service android:name=".service.MyFirebaseInstanceIDService" android:exported="false">
+        <intent-filter>
+            <action android:name="com.google.firebase.INSTANCE_ID_EVENT" />
+        </intent-filter>
+    </service>
+    -->
+    <service
+        android:name=".service.MyJobService"
+        android:exported="false"
+        android:permission="android.permission.BIND_JOB_SERVICE" />
+    <service
+        android:name=".service.RecordingService"
+        android:exported="false"
+        android:foregroundServiceType="microphone"
+        tools:ignore="ForegroundServicePermission">
+        <intent-filter>
+            <action android:name="android.intent.action.MEDIA_BUTTON" />
+
+            <category android:name="android.intent.category.DEFAULT" />
+        </intent-filter>
+    </service>
+    <service
+        android:name=".service.MyService"
+        android:enabled="true" android:exported="false"  />
+
+    <meta-data
+        android:name="com.google.firebase.messaging.default_notification_icon"
+        android:resource="@drawable/app_logo" />
+    <meta-data
+        android:name="com.google.firebase.messaging.default_notification_color"
+        android:resource="@color/colorAccent" />
+    <meta-data
+        android:name="com.google.firebase.messaging.default_notification_channel_id"
+        android:value="@string/default_notification_channel_id" />
+</application>
+
+</manifest>

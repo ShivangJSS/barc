@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_margin="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.QualifyingCriteriaActivity">
+
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:textSize="18sp"-->
+<!--        android:textColor="@color/color_black"-->
+<!--        android:text="Q1. Does the HH’s pas through Qualifying criteria ?"/>-->
+
+<!--    <RadioGroup-->
+<!--        android:id="@+id/rgBlock1"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="6dp"-->
+<!--        android:orientation="vertical">-->
+
+<!--        <RadioButton-->
+<!--            android:id="@+id/rbBlock1_O1"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Accessibility Issues with Town/ Village"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"/>-->
+
+<!--        <RadioButton-->
+<!--            android:id="@+id/rbBlock1_O2"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Door locked /HH not willing"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"/>-->
+
+<!--        <RadioButton-->
+<!--            android:id="@+id/rbBlock1_O3"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="BARC Policy"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"/>-->
+
+<!--        <RadioButton-->
+<!--            android:id="@+id/rbBlock1_O4"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Industry Termination"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"/>-->
+
+<!--        <RadioButton-->
+<!--            android:id="@+id/rbBlock1_O5"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="None - Proceed to eligibility criteria"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"/>-->
+
+<!--    </RadioGroup>-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/txt_b1"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:textSize="18sp"-->
+<!--        android:textColor="@color/color_black"-->
+<!--        android:text="Termination reason"/>-->
+<!--    <LinearLayout-->
+<!--        android:id="@+id/ll_reason_b1"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="@dimen/_4sdp"-->
+<!--        android:background="@drawable/bg_spinner"-->
+<!--        android:orientation="vertical">-->
+
+<!--        <Spinner-->
+<!--            android:id="@+id/spn_reason_block1"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="40dp"/>-->
+
+<!--    </LinearLayout>-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:id="@+id/llBlock2"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:orientation="vertical">-->
+
+<!--        <TextView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:textSize="18sp"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:text="Q2: At your home, which of these TV connections are available currently? "/>-->
+
+<!--        <CheckBox-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="DTH"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"-->
+<!--            android:id="@+id/cbBlock2_O1"/>-->
+<!--        <CheckBox-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Normal Antenna"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"-->
+<!--            android:id="@+id/cbBlock2_O2"/>-->
+<!--        <CheckBox-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Local cable operator (with set top box)"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"-->
+<!--            android:id="@+id/cbBlock2_O3"/>-->
+<!--        <CheckBox-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="None"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"-->
+<!--            android:id="@+id/cbBlock2_O4"/>-->
+<!--        <CheckBox-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="IPTV / Internet-based streaming devices/ WIFI"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"-->
+<!--            android:id="@+id/cbBlock2_O5"/>-->
+<!--        <CheckBox-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="JIO FIBER"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"-->
+<!--            android:id="@+id/cbBlock2_O6"/>-->
+<!--        <CheckBox-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Airtel Xstream"-->
+<!--            android:textColor="@color/color_black"-->
+<!--            android:textSize="16sp"-->
+<!--            android:id="@+id/cbBlock2_O7"/>-->
+
+<!--    </LinearLayout>-->
+
+</LinearLayout>

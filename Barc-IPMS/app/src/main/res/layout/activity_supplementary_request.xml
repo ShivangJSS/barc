@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="@dimen/_8sdp"
+    tools:context=".activities.SupplementaryRequest">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginVertical="8dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CLU No."
+            android:textSize="@dimen/_14sdp"
+            android:textColor="@color/color_black"/>
+
+        <EditText
+            android:id="@+id/etxt_clu_no"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:paddingLeft="4dp"
+            android:textSize="14sp"
+            android:background="@drawable/bg_spinner"
+            android:textColor="@color/color_black"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="User code"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="@color/color_black"/>
+
+        <EditText
+            android:id="@+id/etxt_user_code"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:enabled="false"
+            android:paddingLeft="4dp"
+            android:textSize="14sp"
+            android:background="@drawable/bg_spinner"
+            android:textColor="@color/color_black"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Reason Category"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="@color/color_black"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:background="@drawable/bg_spinner"
+            android:orientation="vertical">
+
+            <Spinner
+                android:id="@+id/spn_sup_cat_reason"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/_6sdp"
+                android:gravity="center_vertical"
+                android:minHeight="40dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_reason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Reason"
+            android:textSize="@dimen/_14sdp"
+            android:visibility="gone"
+            android:textColor="@color/color_black"/>
+
+        <LinearLayout
+            android:id="@+id/ll_reason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:visibility="gone"
+            android:background="@drawable/bg_spinner"
+            android:orientation="vertical">
+
+            <Spinner
+                android:id="@+id/spn_sup_reason"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/_6sdp"
+                android:gravity="center_vertical"
+                android:minHeight="40dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_specify"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Please Specify"
+            android:textSize="13sp"
+            android:visibility="gone"
+            android:textColor="@color/color_black"/>
+
+        <EditText
+            android:visibility="gone"
+            android:id="@+id/etxt_reason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="40dp"
+            android:paddingLeft="4dp"
+            android:paddingTop="4dp"
+            android:textSize="14sp"
+            android:maxLength="255"
+            android:digits="abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ.,"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_spinner"
+            android:textColor="@color/color_black"/>
+
+        <!--supplementary list-->
+        <TextView
+            android:id="@+id/txt_sup_list"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="@color/color_black"
+            android:text="Supplementary available"
+            />
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_supplementary_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp" />
+
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/submit"
+            android:backgroundTint="@color/color_green_google"
+            android:paddingTop="@dimen/margin15"
+            android:paddingBottom="@dimen/margin15"
+            app:cornerRadius="@dimen/margin8"
+            android:layout_marginTop="30dp"
+            android:layout_gravity="center"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>

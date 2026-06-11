@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rb_supp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="@color/color_black"/>
+
+        <TextView
+            android:id="@+id/txt_sup_reason"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/_14sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:visibility="gone"
+            android:textColor="@color/color_black"
+            android:text="Supplementary Reason for "/>
+
+        <EditText
+            android:id="@+id/et_sup_reason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="40dp"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:inputType="text"
+            android:singleLine="false"
+            android:visibility="gone"
+            android:digits="abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ.,-0123456789"
+            android:maxLength="255"
+            android:paddingLeft="@dimen/_4sdp"
+            android:textColor="@color/color_black"
+            android:background="@drawable/bg_spinner"/>
+
+</LinearLayout>

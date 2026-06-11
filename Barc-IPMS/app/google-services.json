@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "879201190749",
+    "project_id": "barc-rm",
+    "storage_bucket": "barc-rm.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879201190749:android:63bc34f8b318214191deb4",
+        "android_client_info": {
+          "package_name": "com.ipmf.barc_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnfHgKfwONnCbSlBuLJ6A7fnv51mgOZxw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

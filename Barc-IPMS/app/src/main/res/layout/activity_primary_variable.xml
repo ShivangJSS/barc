@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginHorizontal="@dimen/_8sdp"
+    tools:context=".designControl.PrimaryVariable">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dashboard"
+        android:visibility="gone"
+        android:textColor="@color/color_black"
+        android:textStyle="bold"
+        android:textSize="@dimen/_30sdp"
+        android:layout_marginTop="50dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:layout_marginTop="15dp"
+        android:textSize="20sp"
+        android:background="@color/color_blue_facebook"
+        android:textColor="@color/color_white"
+        android:text="Primary Variable" />
+
+    <!--not use-->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="State Group"
+        android:visibility="gone"
+        android:textColor="@color/color_black"
+        android:layout_marginTop="@dimen/_12sdp"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:visibility="gone"
+        android:background="@drawable/bg_spinner"
+        android:orientation="vertical">
+
+        <Spinner
+            android:id="@+id/spn_state_group"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Town Class"
+        android:textColor="@color/color_black"
+        android:layout_marginTop="@dimen/_4sdp"
+        />
+
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:background="@drawable/bg_spinner"
+        android:orientation="vertical">
+
+        <Spinner
+            android:id="@+id/spn_town_class"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Census Name"
+        android:textColor="@color/color_black"
+        android:layout_marginTop="@dimen/_4sdp"
+        />
+
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:background="@drawable/bg_spinner"
+        android:orientation="vertical">
+
+    <Spinner
+        android:id="@+id/spn_census_code"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="User "
+        android:textColor="@color/color_black"
+        android:layout_marginTop="@dimen/_4sdp"
+        />
+
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:background="@drawable/bg_spinner"
+        android:orientation="vertical">
+
+        <Spinner
+            android:id="@+id/spn_user_type"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"/>
+
+    </LinearLayout>
+    <!--not use-->
+
+    <TextView
+        android:id="@+id/txt_census_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Census Code :"
+        android:textColor="@color/color_black"
+        android:layout_marginTop="@dimen/_12sdp"
+    />
+
+    <TextView
+        android:id="@+id/txt_town_name"
+        android:visibility="visible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_black"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:text="Town Name :"/>
+
+
+   <TableLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_marginTop="15dp"
+       android:stretchColumns="1,2,3">
+       <TableRow
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:backgroundTint="@color/color_blue_facebook"
+           android:background="@drawable/cell_border"
+           android:weightSum="3">
+           <TextView
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_column="1"
+               android:gravity="start"
+               android:layout_weight="1"
+               android:textColor="@color/color_white"
+               android:padding="@dimen/_8sdp"
+               android:text="Type"
+               android:textSize="15sp"
+               android:textStyle="bold" />
+           <TextView
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:gravity="start"
+               android:layout_marginLeft="@dimen/_8sdp"
+               android:layout_weight="1"
+               android:padding="@dimen/_4sdp"
+               android:textColor="@color/color_white"
+               android:text="Target"
+               android:textSize="15sp"
+               android:textStyle="bold" />
+           <TextView
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_weight="1"
+               android:gravity="center"
+               android:text="Achievment"
+               android:padding="@dimen/_4sdp"
+               android:textColor="@color/color_white"
+               android:textSize="15sp"
+               android:textStyle="bold" />
+       </TableRow>
+   </TableLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_primary_var"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+</LinearLayout>
